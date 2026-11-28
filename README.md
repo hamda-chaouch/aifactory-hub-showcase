@@ -104,10 +104,10 @@ Full architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 | Phase | Deliverable | Status |
 | :--- | :--- | :--- |
-| **Phase 1** | Shell + Core Foundation | 🚧 In Progress |
-| **Phase 2** | AI Media Studio — Auto Content Factory | ⏳ Pending |
-| **Phase 3** | WhisperEngine → Transcriber | ⏳ Pending |
-| **Phase 4** | Gateway + Gemini → Highlight Detection | ⏳ Pending |
+| **Phase 1** | Shell + Core Foundation | ✅ Complete |
+| **Phase 2** | AI Media Studio — Auto Content Factory | ✅ Complete |
+| **Phase 3** | WhisperEngine → Transcriber | ✅ Complete |
+| **Phase 4** | Gateway + Gemini → Highlight Detection | 🚧 In Progress |
 | **Phase 5** | FFmpeg pipeline (Cut · SRT · Burn) | ⏳ Pending |
 | **Phase 6** | Publishing (Telegram + YouTube) | ⏳ Pending |
 | **Phase 7–9** | Manual Image / Video / 3D Tools | ⏳ Pending |
